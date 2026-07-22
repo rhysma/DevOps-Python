@@ -39,14 +39,6 @@ pytest
 ```
 You should see `tests/test_book.py::test_check_out_reduces_available_copies_by_one PASSED`.
 
-## What you'll do with this
-
-Over the semester you'll come back to this project to:
-- Add more unit tests (Week 7)
-- Add integration tests across `Catalog` and `Book` working together (Week 9)
-- Add a smoke test confirming the app runs end-to-end without crashing (Week 10)
-- Add a performance test (e.g., checking out many books quickly) (Week 13)
-- Wire up GitHub Actions to run your tests automatically on every push (Week 11)
 
 You're free to extend the `Catalog` and `Book` classes with new features as your
 team project requires — this starter is meant to be a foundation, not a final product.
